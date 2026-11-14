@@ -1,4 +1,4 @@
-C:\projets\prompt
+prompt
 |   .gitignore
 |   LICENSE
 |   Menu_boutons_accueil.txt
